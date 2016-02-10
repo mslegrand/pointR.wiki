@@ -20,9 +20,9 @@ Needed somewhere convenient to keep the point arrays (aka matrices)
 Possibly using some kind of markers such as
 ``` 
 # begin Points
-x=matrix(...)
-y=matrix(...)
+  x=matrix(...)
+  y=matrix(...)
 # end Points
 ```
 
-But since the demarkation uses comments, this is too tempting for a user to inadvertantly remove.
+But since the demarcation uses comments, this is too tempting for a user to inadvertently remove.
