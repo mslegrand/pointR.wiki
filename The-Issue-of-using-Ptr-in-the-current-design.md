@@ -9,8 +9,10 @@ Ptr is a list of named matrices.
 
 ## Why  Ptr?
 Needed somewhere convenient to keep the point arrays (aka matrices)
+ 
 ### Advantages to using the Ptr List
 * Easy to implement, ie. easy to locate in text
+
 ### Disadvantages to using the Ptr List
 * must prefix each point array with Ptr
 * looks stupid
