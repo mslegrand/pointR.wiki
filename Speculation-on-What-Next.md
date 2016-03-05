@@ -3,10 +3,18 @@
 * Need to be able to expand either panel to full screen when desired.
 * What about multiple scripts (editors?) and plots (and outputs) simultaneously?, 
 
-## Add Editor Short Cuts
-* for shapes? (circles, ellipses, ...)
-* for animations?
-* for grouping/ungouping?
+## Add attribute-value selector/chooser anologous to ptR
+
+- A user editable list, with attrib names and corres vector of values (similar to ptR)
+  something like 
+>    attrs=list(
+>              fill=c('red', 'green','blue'), 
+>              stroke=c('red', 'green','blue'), 
+>              stroke.width=c(1,5,10,20)
+>    )
+
+- only items of the given predetermined class would be selectable
+- a selected item would be set via mouse click and a selection of the value in the attr list
 
 ## Add Drag and Drop Compounds
 
@@ -18,3 +26,8 @@
 This could provide a flexible and potentially unlimited approach to extensions.
 Recall a compound is a composition of elements wrapped in a function and can be used exactly like an element.
 Custom charting widgets might fall under this umbrella
+
+## Add Editor Short Cuts
+* for shapes? (circles, ellipses, ...)
+* for animations?
+* for grouping/ungouping?
