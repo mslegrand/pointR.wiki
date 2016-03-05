@@ -6,12 +6,13 @@
 ## Add attribute-value selector/chooser anologous to ptR
 
 - A user editable list, with attrib names and corres vector of values (similar to ptR)
-  something like 
->    attrs=list(
->              fill=c('red', 'green','blue'), 
->              stroke=c('red', 'green','blue'), 
->              stroke.width=c(1,5,10,20)
->    )
+  something like
+ 
+    attrs=list(
+              fill=c('red', 'green','blue'), 
+              stroke=c('red', 'green','blue'), 
+              stroke.width=c(1,5,10,20)
+    )
 
 - only items of the given predetermined class would be selectable
 - a selected item would be set via mouse click and a selection of the value in the attr list
