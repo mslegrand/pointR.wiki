@@ -1,0 +1,1 @@
+Currently, pointR is not funded. Any suggestion are welcome.
