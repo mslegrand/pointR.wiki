@@ -1,4 +1,3 @@
-# Current Design of ptR
 
 ## What is ptR?
 
@@ -29,7 +28,6 @@ Possibly using some kind of markers such as
 
 But since the demarcation is in the comments, this is too tempting for a user to inadvertently remove.
 
-# tagR
 
 ## What is tagR?
 a list of data.frames  tagging the indices of the corresponding points in ptR.
