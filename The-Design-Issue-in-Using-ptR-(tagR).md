@@ -32,9 +32,16 @@ But since the demarcation is in the comments, this is too tempting for a user to
 ## What is tagR?
 a list of data.frames  tagging the indices of the corresponding points in ptR.
 
-## Why is tagR?
-The form tagR is follows the choice of using ptR as list of point-matrices. One role of tagR, is to 
-tag a collections of points with a set of attributes, hopefully making the design palatable.
+## Why tagR?
+The form tagR is follows the choice of using ptR as list of point-matrices. The role of tagR, is to 
+tag a collections of points with some values. For example, if we have 
+
+    tagR=list(x= data.frame(tag=c(1,7), stroke=c('red','green'))
+
+Then the points 1 and 7 of ptR$x  have been tagged, and we might interpret this as the lines from 1 to 6 are 
+should a stroke of red and the lines from 7 on should be green. 
+
+So hopefully, tagging with a set of attributes  makes the design process more palatable.
 
 
 
