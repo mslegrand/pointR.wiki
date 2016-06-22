@@ -1,3 +1,5 @@
+# Features on the near horizon
+
 ## Enhanced tag operations
 
 ### Tag segment repositioning
@@ -33,6 +35,8 @@ Select a given tag segment and move its points within the array ptR$x and readju
 
 Select and delete a specified tag segment (both points and tag values) This means not only deleting the points from the ptR$x matrix, but also the tag values of tagR$x must be reassigned for all segments following the deleted segment. 
 
+# Forseeable Features on the horizon 
+
 ## Meta Scripting of Points & Tags: 
 User defined preprocessing of ptR arrays and tags
 
@@ -56,6 +60,7 @@ To provide:
 - Add ability to automatically insert necessary point-matrixes (or tag data.frames) when adding compound
   
 
+#Distant Features just over the horizon
 
 ## A Better Layout.
 
@@ -82,6 +87,7 @@ The current layout is too inflexible.
 
 A console would be very useful for checking small statements before commiting
 
+# Speculation on Features
 
 ## An Intuitive Approach to adding animation
 
