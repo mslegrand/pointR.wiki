@@ -1,1 +1,1 @@
-Currently, pointR is not funded. Any suggestion are welcome.
+Currently, pointR is unfunded. Any suggestions are welcome.
