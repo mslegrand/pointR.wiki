@@ -25,10 +25,28 @@ If pasted within the tag set, copy the data frame row and insert with new tag in
 
 If pasted into a different tag set, insert into its data.frame  the appropriate index (tag) and use the implied defaults.
 
-## User defined preprocessing of arrays, tags
+## Meta Scripting of Points & Tags: 
+User defined preprocessing of ptR arrays and tags
 
-Additional editors which when submitted, will access ptR and tagR, perform some user defined operations, and then
+Additional meta-editors to be added which when submitted, can access ptR and tagR, perform some user defined operations, and then
 replace values of ptR and tagR in the main svgR editor. 
+
+An Example
+* user defines code to implement a snap-to of a pt-matrix in the ptR list
+
+Note: this would only be executed upon submitting while in the meta editor 
+
+## Meta Scripting  for Compounds 
+
+The goal is support using files containing ptR-Compounds  in a way similar to that of packages.
+Upon loading the file, we want to automatically run an initialization
+meta script to customize pointR  for use of the compounds contained in that file.
+
+To provide:
+- Ability for custom initialization of pointR for compounds
+- Add insert commands to a popup menu for the editor source to insert a given compound
+- Add ability to automatically insert necessary point-matrixes (or tag data.frames) when adding compound
+  
 
 
 ## A Better Layout.
@@ -57,28 +75,6 @@ The current layout is too inflexible.
 A console would be very useful for checking small statements before commiting
 
 
-## Meta scripting  for Points
-
-Add ability for user to add preprocessing  scripts utilities
-Examples
-* user defines code to maintain a duplicate an pt-matrix in the ptR list
-* user defines code to implement a snap-to of a pt-matrix in the ptR list
-* user defines code to maintaining a composition of pt-matrices in the ptR list
-
-Code would be either executed automatically as points are added, or upon command by
-a menu option (allow user to define menus?)
-
-## Meta Scripting  for Compounds 
-
-The goal is support using files containing ptR-Compounds  in a way similar to that of packages.
-Upon loading the file, we want to automatically run an initialization
-meta script to customize pointR  for use of the compounds contained in that file.
-
-To provide:
-- Ability for custom initialization of pointR for compounds
-- Add insert commands to a popup menu for the editor source to insert a given compound
-- Add ability to automatically insert necessary point-matrixes (or tag data.frames) when adding compound
-  
 ## An Intuitive Approach to adding animation
 
 Not clear how to do this, but it needs to be visually clear. Some ideas are:
