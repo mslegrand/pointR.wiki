@@ -12,13 +12,16 @@ Allow the points of a selected tag segment to be transformed and replaced in the
 ### Copy operation for tag segments 
 
 Requires
-1. selection of tag segment
-2. copy
+
+* selection of tag segment
+* copy into some buffer
 
 ### Paste operation for tag segments
 
 Requires
+
 * selecting where to place that copy (use 0 index for at the begging). This could be either
+
 1. inside the same matrix (df)
 2. inside a different named matrix (& df)
 
