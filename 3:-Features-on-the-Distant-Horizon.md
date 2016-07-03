@@ -2,6 +2,9 @@
 
 Need to add ability to navigate using only keystrokes.
 
+## Dynamic Menu
+
+Need to hide menu items when not applicable. 
 
 ## A Better Layout.
 
