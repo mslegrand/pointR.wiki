@@ -22,8 +22,8 @@ Requires
 
 * selecting where to place that copy (use 0 index for at the begging). This could be either
 
-1. inside the same matrix (df)
-2. inside a different named matrix (& df)
+  -  inside the same matrix (df)
+  -  inside a different named matrix (& df)
 
 
 If pasted within the tag set, copy the data frame row and insert with new tag index. back into the corresponding tag data.frame
