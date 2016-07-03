@@ -4,6 +4,7 @@
 ### Tag segment repositioning
 
 Allow the points of a selected tag segment to be transformed and replaced in the matrix using:
+
 1. rotation
 2. translation
 3. scaling
