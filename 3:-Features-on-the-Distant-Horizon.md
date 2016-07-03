@@ -1,3 +1,7 @@
+## Hotkeys
+
+Need to add ability to navigate using only keystrokes.
+
 
 ## A Better Layout.
 
