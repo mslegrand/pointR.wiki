@@ -7,7 +7,7 @@ It is still in the infancy stage and has lots of room for improvement.
 ### A development history
 - The earliest version of pointR simply render points, and allowed them to be referenced as needed
 - Next transforms was added, to allow reposition of objects. The downside is that this was done using
-the transform=matrix, which does not support animation.
+the *transform=matrix*, which does not support animation.
 - Next tagging was introduced via tagR. Tagging of points presented a way break a matrix of points up into
 pieces and iterate through those pieces
 - Next adding values to the data.frames in tagR. This allowed for assigning attributes to sets of tagged points. Of course, not just attributes are possible. For example, each tagged set might be assigned a shape
