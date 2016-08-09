@@ -20,10 +20,22 @@ to be implement during the iteration through the tagged matrix.
 ### Future development goals
 - A framework for the user to process a set of points prior to commit. A use case might, a custom clip to grid,
 or  reflect of set of points or duplicate at a given location, ... The idea is that when ready the user invokes
-this to modify the ptR array.
-- A framework to add custom controls to add compounds. One vision is a module that add a button, and when clicked, adds code at the cursor position for that compound (shape) and also could add to the ptR array points that define the compound.  For example, a consider a rectangle compound built two points for the corners. 
-    + These ptR custom custom controls should be built using ***shiny modules***
-    + The ***ptR-Modules*** will be loadable from a menu, and when loaded, register themselves for use by adding them to a menu
+this to modify the *ptR list*.
+- A framework to add custom controls which implement compounds. One vision is a framework where
+    + A user defines a **shiny module** to implement a given **compound**
+    + Another user click on a menu choice to select that module for that compound from directory
+    + The module is loaded, registered, adds a menu item  describing itself
+    + When click on that menu item, 
+         + points used to define that compound are given a name and added to ptR
+         + code representing a call to that compound using the above points is generated at the cursor position
+         + The points for that compound are automatically displayed in the graphics ares.
+         + The user adjusts the points as desired.
+
+One example would be a rectangle compound defined by two corner points. This could form the background of a plot. Other examples might be a tiles, annotations, labels, and even plots
+
+- Main points of **ptR Modules**:
+    + ***ptR Modules*** are custom controls be built using ***shiny modules***
+    + The ***ptR-Modules*** will be loadable and when loaded added to a menu
     + ***ptR-Modules will form the critical link for creating a drag&drop-like construction of plots***
 
  
