@@ -46,9 +46,9 @@ So hopefully, tagging with a set of attributes  makes the design process more pa
 
 == Why not combine ptR and tagR into a Single
 
-One alternative is to make a list of named ((*data.tables*)). 
+One alternative is to make a list of named *data.tables*. 
 
-A given((* data.table*)) would consist of a ((*pts*)) column and columns for each ((*attribute*)).
+A given * data.table* would consist of a *pts* column and columns for each *attribute*.
 Each entry of a points column would consist of a set of points. So as an example,
 
 
