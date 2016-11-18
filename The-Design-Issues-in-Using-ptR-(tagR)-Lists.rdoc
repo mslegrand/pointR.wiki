@@ -55,7 +55,10 @@ Each entry of a points column would consist of a set of points. So as an example
 (({(({
   list(
     x=data.table(
-     pts=list( matrix(c(100,100),c(200,300),c(300,200)), matrix(c(40,100),c(500,300),c600,200)),
+     pts=list( 
+         matrix(c(c(100,100),c(200,300),c(300,200)),2), 
+         matrix(c(c(40,100),c(500,300),c(600,200)),2)
+     ),
      fill=c('red','green'),
      stroke=c('black','blue)
     ),
