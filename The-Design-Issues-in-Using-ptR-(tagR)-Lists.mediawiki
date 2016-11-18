@@ -1,5 +1,5 @@
 
-= What is ptR?
+## What is ptR?
 
 ptR is a list of named matrices. 
 * Each named matrix has 2 rows
