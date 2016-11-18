@@ -52,7 +52,7 @@ A given data.table would consist of a pts column and columns for each attribute.
 Each entry of a points column would consist of a set of points. So as an example,
 
 
-(({(({
+
   list(
     x=data.table(
      pts=list( 
@@ -66,5 +66,5 @@ Each entry of a points column would consist of a set of points. So as an example
      pts=list( matrix(c(10,100),c(20,300),c(30,200)))
     )
   )
-}))}))
+
 
