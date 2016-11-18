@@ -14,22 +14,32 @@ How to make an easy deployable version of pointR?
 - As a zip file: user simply invokes 
 
     library(shiny);
+
     runUrl( "weblink to pointR zip")
 
 The problem with this is the libraries would need to be installed. Options for this are
 
 - Install automatically (behind the users back?)
+
     if(!require(somepackage)){
+
         install.packages("somepackage")
+
         library(somepackage)
     }
 - Check, if not install prompt user to install?
     if(!require(somepackage)){
+
         continue<-someMessageWindow()
+
         if(continue){
+
             install.packages("somepackage")
+
             library(somepackage)
+
         } else { exit() } #exit with predjudice
+
     }
 
 ### Help
