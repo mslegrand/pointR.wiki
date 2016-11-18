@@ -67,4 +67,12 @@ Each entry of a points column would consist of a set of points. So as an example
     )
   )
 
+=== Advantages
+
+- Cleaner Interface
+
+=== Disadvantages
+
+- Requires dplyr or tidyVerse
+- Not sure if this is easier to read???
 
