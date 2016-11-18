@@ -28,6 +28,7 @@ The problem with this is the libraries would need to be installed. Options for t
         library(somepackage)
     }
 - Check, if not install prompt user to install?
+
     if(!require(somepackage)){
 
         continue<-someMessageWindow()
