@@ -44,4 +44,24 @@ should a stroke of red and the lines from 7 on should be green.
 So hopefully, tagging with a set of attributes  makes the design process more palatable.
 
 
+## Why not combine ptR and tagR 
+
+One alternative is to make a list of named data.tables. 
+
+A given data.table would consist of a pts column and columns for each attribute.
+Each entry of a points column would consist of a set of points. So as an example,
+
+
+(({(({
+  list(
+    x=data.table(
+     pts=list( matrix(c(100,100),c(200,300),c(300,200)), matrix(c(40,100),c(500,300),c600,200)),
+     fill=c('red','green'),
+     stroke=c('black','blue)
+    ),
+    y=data.table(
+     pts=list( matrix(c(10,100),c(20,300),c(30,200)))
+    )
+  )
+}))}))
 
