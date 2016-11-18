@@ -21,15 +21,15 @@ make help available
 - Should the svgR user guide (and help above) be in seperate browsers, or should they be contained inside an iframe in pointR?
 
 ### Productive Editing
-- should color code svgR keywords
-- should add bookmark capabilities to the editor
-- should allow stepping through code.
-- should have multiple edit windows available (and commit for an svgR window, run for non-svgR windows, implied here is that we have a console output (maybe the current error log would due). We might also want just a console.
+- Should color code svgR keywords
+- Should add bookmark capabilities to the editor
+- Should allow stepping through code.
+- Should have multiple edit windows available (and commit for an svgR window, run for non-svgR windows, implied here is that we have a console output (maybe the current error log would due). We might also want just a console.
 
 
 ### Exporting
-- in addition to saving the svgR code, we should be able to export the svg into a file.
-- Would be great if pointR could open rmd files and insert the svgR code directly.
+- In addition to saving the _svgR_ code, we should be able to export the svg into a file.
+- Would be great if _pointR_ could open _rmd_ files and insert the _svgR_ code directly.
 
  
  
