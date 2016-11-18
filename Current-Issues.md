@@ -1,12 +1,35 @@
 ###Points and Shapes
 Sometimes when editing points, it would be nice be able to toggle off any rendering of shapes. In some cases, this will simplify seeing what is going on
 
-###Auto Tag
-Automated Tagging can be confusing. We probably should fix the auto tag mode at initiation. To do this we need to create a different interface where a choice for auto tag every n points (or manual) is set when a point matrix is first declared to have tags.
-
 ###Degugging 
 Debugging can be painful. To fix this I need to extend the shinyACE editor and a lot of customization for pointR and may also need to provide hooks in svgR.
 
 ###Compounds
 Should there be a naming convention for file extensions of compounds?
 
+###Installation
+How to make an easy deployable version of pointR?
+
+- As a package we can insure dependencies such as svgR, stringr, ... are installed. But this places a barrier for anyone that just wants to try it. 
+- As a zip file: user simply invokes 
+library(shiny);
+runUrl( "<the weblink>")
+
+### help
+make help available
+- The svgR help is not currently being exposed in pointR. 
+- Should the svgR user guide (and help above) be in seperate browsers, or should they be contained inside an iframe in pointR?
+
+### Productive Editing
+- should color code svgR keywords
+- should add bookmark capabilities to the editor
+- should allow stepping through code.
+- should have multiple edit windows available (and commit for an svgR window, run for non-svgR windows, implied here is that we have a console output (maybe the current error log would due). We might also want just a console.
+
+
+### Exporting
+- in addition to saving the svgR code, we should be able to export the svg into a file.
+- Would be great if pointR could open rmd files and insert the svgR code directly.
+
+ 
+ 
