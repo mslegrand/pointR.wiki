@@ -15,7 +15,7 @@ How to make an easy deployable version of pointR?
 library(shiny);
 runUrl( "<the weblink>")
 
-### help
+### Help
 make help available
 - The svgR help is not currently being exposed in pointR. 
 - Should the svgR user guide (and help above) be in seperate browsers, or should they be contained inside an iframe in pointR?
