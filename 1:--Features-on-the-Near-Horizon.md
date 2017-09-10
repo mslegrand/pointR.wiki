@@ -1,3 +1,7 @@
+## Multiple Edit/Graph windows
+
+- To edit svgR, R , compounds snippets, preprocessing point code
+- To allow linking of sets of points across different editors
 
 ## Enhanced tag operations
 
