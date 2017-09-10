@@ -1,13 +1,13 @@
-###Points and Shapes
+### Points and Shapes
 Sometimes when editing points, it would be nice be able to toggle off any rendering of shapes. In some cases, this will simplify seeing what is going on
 
-###Degugging 
+### Degugging 
 Debugging can be painful. To fix this I need to extend the shinyACE editor and a lot of customization for pointR and may also need to provide hooks in svgR.
 
-###Compounds
+### Compounds
 Should there be a naming convention for file extensions of compounds?
 
-###Installation
+### Installation
 How to make an easy deployable version of pointR?
 
 - As a package we can insure dependencies such as svgR, stringr, ... are installed. But this places a barrier for anyone that just wants to try it. 
@@ -45,19 +45,18 @@ The problem with this is the libraries would need to be installed. Options for t
 
 ### Help
 make help available
-- The svgR help is not currently being exposed in pointR. 
 - Should the svgR user guide (and help above) be in seperate browsers, or should they be contained inside an iframe in pointR?
 
 ### Productive Editing
-- Should color code svgR keywords
 - Should add bookmark capabilities to the editor
 - Should allow stepping through code.
 - Should have multiple edit windows available (and commit for an svgR window, run for non-svgR windows, implied here is that we have a console output (maybe the current error log would due). We might also want just a console.
 
 
-### Exporting
-- In addition to saving the _svgR_ code, we should be able to export the svg into a file.
-- Would be great if _pointR_ could open _rmd_ files and insert the _svgR_ code directly.
+### Rmd
+- Currently we must copy and paste into an Rmd.
+  - Would be great if _pointR_ could open _rmd_ files and insert the _svgR_ code directly.
+  - Or at a minimal, single command for copy all and add the results='asis' to the clipboard for pasting.
 
  
  
