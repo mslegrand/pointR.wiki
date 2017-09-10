@@ -13,12 +13,12 @@ Allow the points of a selected tag segment to be transformed and replaced in the
 2. rotation
 3. scaling
 
-## History
+## Edit History and Undo
 
-Some kind of rollback mechanism for editing
+Currently undo cannot go back any further than
+- the last commit
+- the last graphic operation (because of an implie internal commit)
 
-Recording Possibilites are
-1. record only after ever successful commit
-2. record after after ever successful commit and ever point/attribute change
-
-## Options File
+What we would like is:
+- undo go to go back as far as we want.
+- an option to undo back to the last explicit commit.
