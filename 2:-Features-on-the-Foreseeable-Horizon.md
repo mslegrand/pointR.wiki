@@ -1,14 +1,24 @@
 
 ## Meta Scripting of Points & Tags: 
-User defined preprocessing of ptR arrays and tags
+User defined preprocessing of ptR arrays and tags. Note pointR currently as a dummy menu item under tools called, pointFiltering.  The pointFilter would allow to preprocess the ptR variables prior to insertion into the editor.
+This could allow for exotic versions of snap to, or possibly a take one set of pts p and set q to be an transformed copy of p. This might be useful in translating between coordinate systems.
 
-Additional meta-editors to be added which when submitted, can access ptR and tagR, perform some user defined operations, and then
-replace values of ptR and tagR in the main svgR editor. 
+### To Implement 
+This require additional editors, for editing the meta scripts. 
+The meta scripts 
+
+- will be (conditionally?) invoked for any commit of the svgR
+- will be (conditionally?) invoked for any point edit of the svgR
+- will be able to access and edit both ptR and tagR prior to inserting into the svgR editor 
 
 An Example
-* user defines code to implement a snap-to of a pt-matrix in the ptR list
+-  user defines code to implement a snap-to of a pt-matrix in the ptR list
 
-Note: this would only be executed upon submitting while in the meta editor 
+#### Note on Conditionality: 
+
+-   only executed upon submitting while in the meta script editor? 
+-   execute on an commit/point edit of svgR
+-   execute triggered by menu
 
 ## Meta Scripting  for Compounds 
 
