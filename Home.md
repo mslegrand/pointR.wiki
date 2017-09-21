@@ -18,9 +18,20 @@ to be implement during the iteration through the tagged matrix.
 - Next reshuffling the order of the tagged points. One use of this is to change the z-order of the presentation.
 
 ### Future development goals
-- A framework for the user to process a set of points prior to commit. A use case might, a custom clip to grid,
+- **History**: Currently ace can only backup to last commit. To allow to back up beyond last commit one way is
+    + Add anchors for relevant data to update in the Ace editor 
+    + If the user edit has occurred in the ace editor, freeze the point screen until a commit is made.
+    + Upon point insertions/change/deletion update the ace editor using anchors to insert.
+- Support for code without any pointR variables
+- *Point Transfer Functions*: A framework for the user to process a set of points prior to commit. A use case might, a custom clip to grid,
 or  reflect of set of points or duplicate at a given location, ... The idea is that when ready the user invokes
 this to modify the *ptR list*.
+- Multiple editor windows
+    + Allow different ptR-windows to share points.
+    + Edit pure R code
+    + Edit snippets
+    + Edit *point Transfer functions*.
+- Possibly replace ptR$x, tagR$x by combining both into with tribbles? 
 - A framework to add custom controls which implement compounds. One vision is a framework where
     + A user defines a **shiny module** to implement a given **compound**
     + Another user click on a menu choice to select that module for that compound from directory
