@@ -92,7 +92,7 @@ the source code itself, should be able to run (generate the graphics) withour re
 
 
 
-#### A famework for custom controls
+#### A Framework to add  Custom Controls to poinR.
 
 - A framework to add custom controls which implement compounds. One vision is a framework where
     + A user defines a **shiny module** to implement a given **compound**
