@@ -42,9 +42,9 @@ Of course, since to render, one return from the svgR call, this is not simple a 
 and then execute. 
 
 
-#### Point Filtering Functions (aka. Reprocessing or Transfer)
+#### Point Filtering (aka. Reprocessing or Transfer)
  
-A framework for the user to processing points prior to being inserted into the source code. There 2 possible source for the points to be processed.
+A framework for the user to processing points prior to being inserted into the source code. There 2 possible sources for the points to be processed.
 
 1.  Points returned from a mouse click.
  
@@ -53,6 +53,7 @@ Use cases for this include.
 * custom snapping to a line or curve
 * creating guides
 * generating a reflected set of points (through a given axis or radially through a point)
+* coordinate conversions (?)
 
 
 2.  Points associated with another source (editor window?) 
