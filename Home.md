@@ -31,15 +31,6 @@ It is still in the infancy stage and has lots of room for improvement.
 
 ### Future development goals
 
-#### Add a Shiny Input Control Generator.
-
-It shouldn't be too hard to write a turn key input control generator based on the svgR that would require minimal to none javascript coding on the user's part.
-
-#### Step through source while rendering.
-
-Allow the user to step through the code, to observe the sequence of rendering events as they occur.
-Of course, since to render, one return from the svgR call, this is not simple a debug or browser call, To implement this one needs to remove the remaining portions of the R call or the remaing portions of the SVG tree
-and then execute. 
 
 
 #### Point Filtering (aka. Reprocessing or Transfer)
