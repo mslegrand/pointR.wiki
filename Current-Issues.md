@@ -1,3 +1,13 @@
+### Where to keep 3rd party Javascript libraries
+
+The usual practice for 3rd party js libs appears to be to just point to the appropriate lib location on the web. (such as the google api, etc). However, this app should be running locally, so it might make more sense to include all necessary (js) libs in the www directory. The argument against this is essentially the fear of code bloat. So what is the best practice for this situation? Should we do both? i.e.
+
+```
+<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.4.2/jquery.min.js"></script>
+<script>!window.jQuery && document.write('<script src="jquery-1.4.2.min.js"><\/script>')</script>
+```
+
+
 ### Points and Shapes
 Sometimes when editing points, it would be nice be able to toggle off any rendering of shapes. In some cases, this will simplify seeing what is going on
 
