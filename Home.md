@@ -42,7 +42,7 @@ Of course, since to render, one return from the svgR call, this is not simple a 
 and then execute. 
 
 
-#### Point Transfer Functions
+#### Point Filtering Functions (aka. Reprocessing or Transfer)
  
 A framework for the user to processing points prior to being inserted into the source code. There 2 possible source for the points to be processed.
 
