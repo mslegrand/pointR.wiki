@@ -19,7 +19,7 @@ In pointR, programming combines both coding by keyboard and mouse. Points are co
 
 ### Shiny (The How)
 
-The **pointR** app is a browser based application running on a the Shiny server by **RStudio** that generates SVG using svgR.     
+The **pointR** app is a browser based application running on a the Shiny server by **RStudio** that generates **SVG** using the _R_ package **svg**R.     
 
 
 
