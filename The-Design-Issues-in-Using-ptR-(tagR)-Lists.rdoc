@@ -44,7 +44,7 @@ should a stroke of red and the lines from 7 on should be green.
 So hopefully, tagging with a set of attributes  makes the design process more palatable.
 
 
-== Why not combine ptR and tagR into a Single
+== Why not combine ptR and tagR?
 
 One alternative is to make a list of consisting of  *data.tables* or more precisely *tibbles*. 
 
@@ -52,7 +52,7 @@ A given *tibble* would contain at least one column consistiong of the *pts* matr
 So as an example,
 
 
-
+```
   ptR<-list(
     x=tibble(
      pts=list( 
@@ -66,8 +66,18 @@ So as an example,
      pts=list( matrix(c(10,100),c(20,300),c(30,200)))
     )
   )
+```
 
-=== Alternatives to ptR-list
+=== Advantages
+
+- Cleaner Interface
+
+=== Disadvantages
+
+- Requires dplyr or tidyVerse
+- Not sure if this is easier to read???
+
+== An alternative to the ptR-list
 
 An alternative to the *ptR list construct* is to allow the user
 to selcct (hightlight) a tibble in the editor and then declare (via menu/button) that
@@ -90,17 +100,12 @@ y<-tribble(
      pts=list( matrix(c(10,100),c(20,300),c(30,200)))
     )
 ```
-we refer to the first point of x as
+we then refer to the first point of x as
 ```
-x$pts[,1] # instead of ptR$x$pts[,1]
+x$pts[,1] 
 ```
-
-=== Advantages
-
-- Cleaner Interface
-
-=== Disadvantages
-
-- Requires dplyr or tidyVerse
-- Not sure if this is easier to read???
+instead of 
+```
+ptR$x$pts[,1]
+```
 
