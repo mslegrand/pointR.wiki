@@ -48,9 +48,8 @@ So hopefully, tagging with a set of attributes  makes the design process more pa
 
 One alternative is to make a list of consisting of  *data.tables* or more precisely *tibbles*. 
 
-A given *tibble* would contain at least one column consistiong of the *pts* matrices. Additional columns can represent anything the user would like to have associated with that set of points, for example *attributes*.
+A given *tibble* would contain at least one column consisting of the *pts* matrices. Additional columns can represent anything the user would like to have associated with that set of points, for example *attributes*.
 So as an example,
-
 
 ```
   ptR<-list(
@@ -71,16 +70,18 @@ So as an example,
 === Advantages
 
 - Cleaner Interface
+- can even use *tribbles*, which would be much more readable
 
 === Disadvantages
 
-- Requires dplyr or tidyVerse
-- Not sure if this is easier to read???
+- Requires exteral libraries such as tibble, dplyr or tidyVerse
+- Add an additional name to address points. Instead of ptR$x[,1] we now have something of the form ptR$x$pts[,]
 
-== An alternative to the ptR-list
 
-An alternative to the *ptR list construct* is to allow the user
-to selcct (hightlight) a tibble in the editor and then declare (via menu/button) that
+== An alternative to using the ptR-list construction.
+
+An alternative to the *ptR list construction* is to allow the user
+to select (hightlight) a tibble in the editor and then declare (via menu/button) that
 the tibble is editable via the graphical interface.
 
 The advantage to this is that no-longer would we be required to use the ptR$ prefix to
@@ -88,7 +89,7 @@ address a variable x.
 
 For example, given
 ```
-x<-tribble(
+x<-tibble(
      pts=list( 
          matrix(c(c(100,100),c(200,300),c(300,200)),2), 
          matrix(c(c(40,100),c(500,300),c(600,200)),2)
@@ -96,7 +97,7 @@ x<-tribble(
      fill=c('red','green'),
      stroke=c('black','blue)
     )
-y<-tribble(
+y<-tibble(
      pts=list( matrix(c(10,100),c(20,300),c(30,200)))
     )
 ```
