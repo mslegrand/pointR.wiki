@@ -46,15 +46,15 @@ So hopefully, tagging with a set of attributes  makes the design process more pa
 
 == Why not combine ptR and tagR into a Single
 
-One alternative is to make a list of named *data.tables*. 
+One alternative is to make a list of consisting of  *data.tables* or more precisely *tibbles*. 
 
-A given * data.table* would consist of a *pts* column and columns for each *attribute*.
-Each entry of a points column would consist of a set of points. So as an example,
+A given *tibble* would contain at least one column consistiong of the *pts* matrices. Additional columns can represent anything the user would like to have associated with that set of points, for example *attributes*.
+So as an example,
 
 
 
   ptR<-list(
-    x=tribble(
+    x=tibble(
      pts=list( 
          matrix(c(c(100,100),c(200,300),c(300,200)),2), 
          matrix(c(c(40,100),c(500,300),c(600,200)),2)
@@ -62,12 +62,22 @@ Each entry of a points column would consist of a set of points. So as an example
      fill=c('red','green'),
      stroke=c('black','blue)
     ),
-    y=tribble(
+    y=tibble(
      pts=list( matrix(c(10,100),c(20,300),c(30,200)))
     )
   )
- 
-or even lose the list and use
+
+=== Alternatives to ptR-list
+
+An alternative to the *ptR list construct* is to allow the user
+to selcct (hightlight) a tibble in the editor and then declare (via menu/button) that
+the tibble is editable via the graphical interface.
+
+The advantage to this is that no-longer would we be required to use the ptR$ prefix to
+address a variable x. 
+
+For example, given
+```
 x<-tribble(
      pts=list( 
          matrix(c(c(100,100),c(200,300),c(300,200)),2), 
@@ -79,8 +89,11 @@ x<-tribble(
 y<-tribble(
      pts=list( matrix(c(10,100),c(20,300),c(30,200)))
     )
-
-
+```
+we refer to the first point of x as
+```
+x$pts[,1] # instead of ptR$x$pts[,1]
+```
 
 === Advantages
 
