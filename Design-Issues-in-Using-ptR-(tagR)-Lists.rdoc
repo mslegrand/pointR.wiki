@@ -1,10 +1,14 @@
 
 == What is ptR?
 
-ptR is a list of named matrices. 
-* Each named matrix has 2 rows
-* Each col represents a point
-* Thus each matrix represents a sequence of points
+ptR is named list whose components are either *point-matrices* or *tibbles*
+*  *point-matrices*. 
+  + A point-matrix is a matrix, 
+    + Each named matrix has 2 rows
+    + Each col represents a point
+  + Thus each point-matrix represents a sequence of points
+* tibbles
+  + containg a point matrix as above
 
 == Why  ptR?
 Needed somewhere convenient to keep the point arrays (aka matrices)
