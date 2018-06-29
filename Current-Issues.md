@@ -64,9 +64,10 @@ make help available
 
 
 ### Rmd
-- Currently we must copy and paste into an Rmd.
+- Currently we support basic Rmds, but some improvements under consideration:
   - Would be great if _pointR_ could open _rmd_ files and insert the _svgR_ code directly.
   - Or at a minimal, single command for copy all and add the results='asis' to the clipboard for pasting.
 
- 
+### Drippets
+- The current drippet editor needs to be improved
  
