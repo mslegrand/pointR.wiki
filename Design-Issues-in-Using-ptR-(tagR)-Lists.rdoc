@@ -9,8 +9,8 @@ ptR is named list whose components are either *point-matrices* or *tibbles*
     - Each named matrix has 2 rows
     - Each col represents a point
   - Thus each point-matrix represents a sequence of points
-- tibbles
-  -  containinng a point matrix as above
+- *tibbles*
+  -  each tibble contains a *point-matrix* as above to uses to specify a collection of point sets
 
 == Why  ptR?
 Needed somewhere convenient to keep the point arrays (aka matrices)
