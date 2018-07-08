@@ -3,11 +3,10 @@
 - A better *dnippet* editor.
 - Better Shortcuts for snippets
 - Preprocessing point code
-  +  Allow user to specify a transform on the points prior to insertion into the editor
-  +  Allow the user to specify a transform on the tibble prior to insertion back into the editor
+  +  Some online help for the preprocessor
 - Allow linking of data  across different editor pages
 
-** Enhanced matrix ,ode operations
+** Enhanced matrix ,mode operations
 
 Currently under matrix mode, we can translate a set of points. But it would be great if we could
 also rotate and scale those points.
