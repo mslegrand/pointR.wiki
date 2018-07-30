@@ -1,4 +1,4 @@
-** Multiple Edit/Graph windows
+** On Edit/Graph windows
 
 - A better *dnippet* editor.
 - Better Shortcuts for snippets
