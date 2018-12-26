@@ -21,3 +21,7 @@
   b. r plain R files
 18. - previously pointR only accepted svgR files with a list of point definitions (ptR)
 19. Replaced svDialogs with shinyFiles.
+20. Added multi-tab windows
+21. Added projects (pprj)
+22. Make projects relocatable
+
