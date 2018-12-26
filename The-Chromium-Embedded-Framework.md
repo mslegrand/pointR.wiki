@@ -1,0 +1,1 @@
+Using cef we can turn pointR into a standalone. A shell script together with cef as the browser works nicely. For linux, mac, this should too hard, however I will need to include a cef binary. Window may be problamatic, I would need access to a windows box which I don't have. 
