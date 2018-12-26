@@ -1,7 +1,7 @@
 
 == What is ptR?
 
-((*ptR*)) is named list whose components are either *point-matrices* or *tibbles*
+*ptR* is named list whose components are either *point-matrices* or *tibbles*
 
 -  *point-matrices*. 
   - A point-matrix is a matrix, 
