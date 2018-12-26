@@ -1,0 +1,19 @@
+** On Edit/Graph windows
+
+- A better *dnippet* editor.
+  - use minimized images, and double click to edit (which would then maximize images).
+- Allow linking of data (tibbles) across different editor pages
+   - 1-way or 2-way linking?
+
+** Enhanced  point-column-matrix operations 
+
+Currently under matrix mode, we can translate a set of points. But it would be great if we could
+also rotate and scale those points.
+
+
+- Better Snippet handling 
+   - snippets per editor? or per editor-mode? (like all ptR share the same snippets)
+   - need to be able to turn on and off snipptes and to remove snippets
+   - need to restore snippets upon reloading a ptR session.
+
+ 
