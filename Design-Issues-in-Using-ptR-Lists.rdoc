@@ -1,8 +1,7 @@
 
 == What is ptR?
 
-ptR is named list whose components are either *point-matrices* or *tibbles*
-ptR is named list whose components are either *point-matrices* or *tibbles*
+((*ptR*)) is named list whose components are either *point-matrices* or *tibbles*
 
 -  *point-matrices*. 
   - A point-matrix is a matrix, 
@@ -12,7 +11,7 @@ ptR is named list whose components are either *point-matrices* or *tibbles*
 - *tibbles*
   -  each tibble contains a *point-matrix* as above to uses to specify a collection of point sets
 
-== Why  ptR?
+== Why use a list with the fixed name ptR?
 Needed somewhere convenient to keep the point arrays (aka matrices)
  
 === Advantages to using the ptR List
