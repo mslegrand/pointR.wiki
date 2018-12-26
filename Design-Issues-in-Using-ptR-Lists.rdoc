@@ -9,21 +9,24 @@
     - Each col represents a point
     - Thus each point-matrix represents a sequence of points
 - *tibbles*
-  -  each tibble contains a *point-matrix* as above to specify a sequence  of points
+    -  each tibble contains a *point-matrix* as above to specify a sequence  of points
 
 = Why use a list with the fixed name ptR?
 Needed somewhere convenient to keep the point arrays (aka matrices)
  
-== Advantages to using the ptR List
-* Easy to implement, ie. easy to locate in text
+= Advantages to using the ptR List format
 
-=== Disadvantages to using the ptR List
+* Easy to implement, ie. easy to locate in the source
+
+= Disadvantages to using the ptR List
+
 * must prefix each point array with ptR
 * looks stupid
 
-== Alternatives to ptR?
+= Alternatives to ptR?
 
 Possibly using some kind of markers such as
+
 ``` 
 # begin Points
   x=matrix(...)
