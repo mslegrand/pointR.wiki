@@ -3,7 +3,7 @@
 
 *ptR* is named list whose components are either *point-matrices* or *tibbles*
 
--  *point-matrices*. 
+-  *point-matrices* are simply matrices contained in the *ptR* list. 
   - A point-matrix is a matrix, 
     - Each named matrix has 2 rows
     - Each col represents a point
