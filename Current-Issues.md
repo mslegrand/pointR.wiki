@@ -29,17 +29,17 @@ How to make an easy deployable version of pointR?
 
 The problem with this is the libraries would need to be installed. Options for this are
 
-- Install automatically (behind the users back?)
+- directly use r-shiny-electron to bundle and deploy with docker inside
+   - (https://github.com/dirkschumacher/r-shiny-electron)
+- Install automatically to R libs (behind the users back?)
 
-    if(!require(somepackage)){
-
+    `if(!require(somepackage)){
         install.packages("somepackage")
-
         library(somepackage)
-    }
+    }`
 - Check, if not install prompt user to install?
 
-    if(!require(somepackage)){
+    `if(!require(somepackage)){
 
         continue<-someMessageWindow()
 
@@ -51,7 +51,8 @@ The problem with this is the libraries would need to be installed. Options for t
 
         } else { exit() } #exit with predjudice
 
-    }
+    }`
+
 
 ### Help
 make help available
