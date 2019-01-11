@@ -33,25 +33,25 @@ The problem with this is the libraries would need to be installed. Options for t
    - (https://github.com/dirkschumacher/r-shiny-electron)
 - Install automatically to R libs (behind the users back?)
 
-    `if(!require(somepackage)){
+`
+    if(!require(somepackage)){
         install.packages("somepackage")
         library(somepackage)
-    }`
+    }
+`
 - Check, if not install prompt user to install?
 
-    `if(!require(somepackage)){
-
+`
+    if(!require(somepackage)){
         continue<-someMessageWindow()
-
         if(continue){
-
             install.packages("somepackage")
-
             library(somepackage)
-
-        } else { exit() } #exit with predjudice
-
-    }`
+        } else { 
+            exit() 
+        } #exit with predjudice
+    }
+`
 
 
 ### Help
