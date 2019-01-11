@@ -35,8 +35,11 @@ The problem with this is the libraries would need to be installed. Options for t
 
 `
     if(!require(somepackage)){
+
         install.packages("somepackage")
+
         library(somepackage)
+
     }
 `
 - Check, if not install prompt user to install?
