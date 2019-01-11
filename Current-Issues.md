@@ -34,6 +34,7 @@ The problem with this is the libraries would need to be installed. Options for t
 - Install automatically to R libs (behind the users back?)
 
 `
+
     if(!require(somepackage)){
 
         install.packages("somepackage")
@@ -41,6 +42,7 @@ The problem with this is the libraries would need to be installed. Options for t
         library(somepackage)
 
     }
+
 `
 - Check, if not install prompt user to install?
 
