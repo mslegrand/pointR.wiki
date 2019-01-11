@@ -47,15 +47,25 @@ The problem with this is the libraries would need to be installed. Options for t
 - Check, if not install prompt user to install?
 
 `
+
     if(!require(somepackage)){
+
         continue<-someMessageWindow()
+
         if(continue){
+
             install.packages("somepackage")
+
             library(somepackage)
+
         } else { 
+
             exit() 
+
         } #exit with predjudice
+
     }
+
 `
 
 
